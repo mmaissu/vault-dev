@@ -12,6 +12,7 @@ import { IDL } from './idl'
 import Admin from './Admin'
 import AmountPresets from './components/AmountPresets'
 import HowItWorks from './components/HowItWorks'
+import Faucet from './components/Faucet'
 import {
   SHARE_MINT,
   TKA_MINT,
@@ -340,6 +341,7 @@ export default function App() {
                 ) : (
                   <p className="muted loading" role="status"><span className="spinner" aria-hidden="true"></span>Загрузка…</p>
                 )}
+                <Faucet onSuccess={refresh} />
               </section>
 
               {user && !user.card && (

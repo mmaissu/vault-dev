@@ -135,6 +135,17 @@ npm run dev
 | Закрыть позицию | [63WEVbbw…](https://explorer.solana.com/tx/63WEVbbwGHSkyojD6SjHrtBQ7ReroQYdXBWZCKKxNRJyNy65ANXhZ9mFTZDCtUPRsz4qLG4Xj7QARvdap9QsDUwT?cluster=devnet) |
 | Открыть позицию (97,88 – 120,03 TKB за 1 TKA) | [2dzGUbys…](https://explorer.solana.com/tx/2dzGUbysHUUM8xobk9ZVtEdS1YjeeYkYUPncGGYEhSCyo4cQ2eQSvBtY841KBmQqtqTN1ZgXNZ6oN8qBMzJX2mJQ?cluster=devnet) |
 
+## Проверка пользователем
+
+Сценарий обычного пользователя пройден вручную в Phantom (devnet): получить SOL → создать карточку → внести (кнопка 50%) → вывести (кнопка 100%). Пошаговая инструкция со скриншотами: [docs/USER_GUIDE.md](docs/USER_GUIDE.md).
+
+| Действие | Транзакция |
+|---|---|
+| Получить 1 тестовый SOL (кнопка «Получить 1 тестовый SOL») | см. скриншот docs/screenshots/03-faucet.png |
+| Создать карточку | [Explorer](https://explorer.solana.com/tx/3SPWtGVWLPqR9mUGM48mdYjiAYac3mueEbAZhPVgt9rx6A8FQvfxy8g7nvHVwDCwb66LurRt5AvaVCxQyrZ8YQdS?cluster=devnet) |
+| Внести (кнопка 50%) | [Explorer](https://explorer.solana.com/tx/42m7UJFnyb1aPNBLSqkidTsMHbhZLTv2DAvx5qFvnrciXBRuKjneNqYDYYMvkCf7dZMYEHcfZ8LHQHnjWR5HzJ8i?cluster=devnet) |
+| Вывести (кнопка 100%) | [Explorer](https://explorer.solana.com/tx/5QJwib9neabTDsLHgBpsipUZFE8EmxBxxScsKdQRfeYU1LteSZFpJr4UjVxauAmyrspPHZHdvqB54DWKpAUTr4WY?cluster=devnet) |
+
 ## Структура репозитория
 
 ```
